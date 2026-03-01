@@ -6,6 +6,7 @@
 !/ReadMe.md
 !/templates/
 !/MAIN.bat
+!/MAIN.sh
 !/templates/vcd2sgv/
 !/templates/vcd2sgv/**
 !/tests/
@@ -14,6 +15,7 @@
 /Project/*
 !/Project/.gitkeep
 !/setup_toolkit.bat
+!/setup_toolkit.sh
 !SV_SUPPORT_MID_CHECK_2026-02-24.md
 # Ignore local sync helper script
 /SyncProjectsToSourceProject.bat

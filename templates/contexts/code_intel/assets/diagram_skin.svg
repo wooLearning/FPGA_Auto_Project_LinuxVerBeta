@@ -99,333 +99,333 @@ text {
   </g>
   
   <!-- NOT symbol based on Primitive_Symbols/not.svg -->
-  <g s:type="not" transform="translate(450,100)" s:width="68" s:height="54">
+  <g s:type="not" transform="translate(450,100)" s:width="122" s:height="97">
     <s:alias val="$_NOT_"/>
     <s:alias val="$not"/>
     <s:alias val="$logic_not"/>
-    <path d="M0,0 L0,54 L54,27 Z" class="$cell_id"/>
-    <circle cx="60" cy="27" r="4.5" class="$cell_id"/>
-    <g transform="translate(0,27)" s:x="0" s:y="27" s:pid="A">
-      <text x="2" y="0" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
+    <path d="M0,0 L0,97 L97,48.5 Z" class="$cell_id"/>
+    <circle cx="108" cy="48.5" r="8" class="$cell_id"/>
+    <g transform="translate(0,49)" s:x="0" s:y="49" s:pid="A">
+      <text x="4" y="0" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(68,27)" s:x="68" s:y="27" s:pid="Y">
-      <text x="-24" y="0" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
+    <g transform="translate(122,49)" s:x="122" s:y="49" s:pid="Y">
+      <text x="-34" y="0" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="dff" transform="translate(350,150)" s:width="54" s:height="64">
+  <g s:type="dff" transform="translate(350,150)" s:width="97" s:height="115">
     <s:alias val="$dff"/>
     <s:alias val="$_DFF_"/>
     <s:alias val="$_DFF_P_"/>
     <s:alias val="$_DFF_N_"/>
-    <rect width="54" height="64" x="0" y="0" class="$cell_id"/>
-    <path d="M0,46 L6,43 L0,40" class="$cell_id"/>
-    <g transform="translate(0,22)" s:x="0" s:y="22" s:pid="D">
-      <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
+    <rect width="97" height="115" x="0" y="0" class="$cell_id"/>
+    <path d="M0,83 L11,77 L0,72" class="$cell_id"/>
+    <g transform="translate(0,40)" s:x="0" s:y="40" s:pid="D">
+      <text x="4" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
     </g>
-    <g transform="translate(0,46)" s:x="0" s:y="46" s:pid="CLK">
-      <text x="8" y="3" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">CLK</text>
+    <g transform="translate(0,83)" s:x="0" s:y="83" s:pid="CLK">
+      <text x="14" y="3" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">CLK</text>
     </g>
-    <g s:x="0" s:y="46" s:pid="C"/>
-    <g transform="translate(54,22)" s:x="54" s:y="22" s:pid="Q">
-      <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
+    <g s:x="0" s:y="83" s:pid="C"/>
+    <g transform="translate(97,40)" s:x="97" s:y="40" s:pid="Q">
+      <text x="-4" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
     </g>
   </g>
 
   <!-- ADFF symbol based on Primitive_Symbols/adff.svg -->
-  <g s:type="adff" transform="translate(350,150)" s:width="54" s:height="82">
+  <g s:type="adff" transform="translate(350,150)" s:width="97" s:height="148">
     <s:alias val="$adff"/>
-    <rect x="0" y="18" width="54" height="64" class="$cell_id"/>
-    <path d="M27,0 L27,18" class="$cell_id"/>
-    <path d="M0,64 L6,61 L0,58" class="$cell_id"/>
+    <rect x="0" y="32" width="97" height="115" class="$cell_id"/>
+    <path d="M49,0 L49,32" class="$cell_id"/>
+    <path d="M0,115 L11,110 L0,104" class="$cell_id"/>
 
-    <g transform="translate(0,39)" s:x="0" s:y="39" s:pid="D">
-      <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
+    <g transform="translate(0,70)" s:x="0" s:y="70" s:pid="D">
+      <text x="4" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
     </g>
-    <g transform="translate(0,61)" s:x="0" s:y="61" s:pid="CLK">
-      <text x="8" y="3" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">CLK</text>
+    <g transform="translate(0,110)" s:x="0" s:y="110" s:pid="CLK">
+      <text x="14" y="3" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">CLK</text>
     </g>
-    <g s:x="0" s:y="61" s:pid="C"/>
-    <g transform="translate(54,39)" s:x="54" s:y="39" s:pid="Q">
-      <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
+    <g s:x="0" s:y="110" s:pid="C"/>
+    <g transform="translate(97,70)" s:x="97" s:y="70" s:pid="Q">
+      <text x="-4" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
     </g>
-    <g transform="translate(27,0)" s:x="27" s:y="0" s:pid="ARST">
-      <text x="0" y="28" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle;" class="$cell_id">CLR</text>
+    <g transform="translate(49,0)" s:x="49" s:y="0" s:pid="ARST">
+      <text x="0" y="50" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle;" class="$cell_id">CLR</text>
     </g>
   </g>
 
   <!-- ADFFE symbol based on Primitive_Symbols/adffe.svg -->
-  <g s:type="adffe" transform="translate(350,150)" s:width="54" s:height="96">
+  <g s:type="adffe" transform="translate(350,150)" s:width="97" s:height="173">
     <s:alias val="$adffe"/>
-    <rect x="0" y="24" width="54" height="72" class="$cell_id"/>
-    <path d="M27,0 L27,24" class="$cell_id"/>
-    <path d="M0,78 L6,75 L0,72" class="$cell_id"/>
+    <rect x="0" y="43" width="97" height="130" class="$cell_id"/>
+    <path d="M49,0 L49,43" class="$cell_id"/>
+    <path d="M0,140 L11,135 L0,130" class="$cell_id"/>
 
-    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="D">
-      <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
+    <g transform="translate(0,76)" s:x="0" s:y="76" s:pid="D">
+      <text x="4" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
     </g>
-    <g transform="translate(0,60)" s:x="0" s:y="60" s:pid="EN">
-      <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">EN</text>
+    <g transform="translate(0,108)" s:x="0" s:y="108" s:pid="EN">
+      <text x="4" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">EN</text>
     </g>
-    <g transform="translate(0,78)" s:x="0" s:y="78" s:pid="CLK">
-      <text x="8" y="3" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">CLK</text>
+    <g transform="translate(0,140)" s:x="0" s:y="140" s:pid="CLK">
+      <text x="14" y="3" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">CLK</text>
     </g>
-    <g s:x="0" s:y="78" s:pid="C"/>
-    <g transform="translate(54,42)" s:x="54" s:y="42" s:pid="Q">
-      <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
+    <g s:x="0" s:y="140" s:pid="C"/>
+    <g transform="translate(97,76)" s:x="97" s:y="76" s:pid="Q">
+      <text x="-4" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
     </g>
-    <g transform="translate(27,0)" s:x="27" s:y="0" s:pid="ARST">
-      <text x="0" y="34" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle;" class="$cell_id">CLR</text>
+    <g transform="translate(49,0)" s:x="49" s:y="0" s:pid="ARST">
+      <text x="0" y="61" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle;" class="$cell_id">CLR</text>
     </g>
   </g>
 
   <!-- DFFE symbol based on Primitive_Symbols/dffe.svg -->
-  <g s:type="dffe" transform="translate(350,150)" s:width="54" s:height="82">
+  <g s:type="dffe" transform="translate(350,150)" s:width="97" s:height="148">
     <s:alias val="$dffe"/>
     <s:alias val="$_DFFE_NN_"/>
     <s:alias val="$_DFFE_NP_"/>
     <s:alias val="$_DFFE_PN_"/>
     <s:alias val="$_DFFE_PP_"/>
-    <rect x="0" y="18" width="54" height="64" class="$cell_id"/>
-    <path d="M0,62 L6,59 L0,56" class="$cell_id"/>
+    <rect x="0" y="32" width="97" height="115" class="$cell_id"/>
+    <path d="M0,112 L11,106 L0,101" class="$cell_id"/>
 
-    <g transform="translate(0,34)" s:x="0" s:y="34" s:pid="D">
-      <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
+    <g transform="translate(0,61)" s:x="0" s:y="61" s:pid="D">
+      <text x="4" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
     </g>
-    <g transform="translate(0,48)" s:x="0" s:y="48" s:pid="EN">
-      <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">EN</text>
+    <g transform="translate(0,86)" s:x="0" s:y="86" s:pid="EN">
+      <text x="4" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">EN</text>
     </g>
-    <g transform="translate(0,62)" s:x="0" s:y="62" s:pid="CLK">
-      <text x="8" y="3" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">CLK</text>
+    <g transform="translate(0,112)" s:x="0" s:y="112" s:pid="CLK">
+      <text x="14" y="3" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">CLK</text>
     </g>
-    <g s:x="0" s:y="62" s:pid="C"/>
-    <g transform="translate(54,34)" s:x="54" s:y="34" s:pid="Q">
-      <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
+    <g s:x="0" s:y="112" s:pid="C"/>
+    <g transform="translate(97,61)" s:x="97" s:y="61" s:pid="Q">
+      <text x="-4" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
     </g>
   </g>
 
   <!-- DLATCH symbol based on Primitive_Symbols/dlatch.svg -->
-  <g s:type="dlatch" transform="translate(350,150)" s:width="54" s:height="64">
+  <g s:type="dlatch" transform="translate(350,150)" s:width="97" s:height="115">
     <s:alias val="$dlatch"/>
-    <rect x="0" y="12" width="54" height="52" class="$cell_id"/>
-    <g transform="translate(0,28)" s:x="0" s:y="28" s:pid="D">
-      <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
+    <rect x="0" y="22" width="97" height="94" class="$cell_id"/>
+    <g transform="translate(0,50)" s:x="0" s:y="50" s:pid="D">
+      <text x="4" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">D</text>
     </g>
-    <g transform="translate(0,44)" s:x="0" s:y="44" s:pid="EN">
-      <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">EN</text>
+    <g transform="translate(0,79)" s:x="0" s:y="79" s:pid="EN">
+      <text x="4" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">EN</text>
     </g>
-    <g transform="translate(54,28)" s:x="54" s:y="28" s:pid="Q">
-      <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
+    <g transform="translate(97,50)" s:x="97" s:y="50" s:pid="Q">
+      <text x="-4" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Q</text>
     </g>
   </g>
 
   <!-- Arithmetic / Compare symbols from Primitive_Symbols -->
-  <g s:type="add" transform="translate(50,150)" s:width="54" s:height="54">
+  <g s:type="add" transform="translate(50,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$add"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">+</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">+</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="sub" transform="translate(120,150)" s:width="54" s:height="54">
+  <g s:type="sub" transform="translate(120,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$sub"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">-</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">-</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="mul" transform="translate(150,150)" s:width="54" s:height="54">
+  <g s:type="mul" transform="translate(150,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$mul"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">*</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">*</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="div" transform="translate(220,150)" s:width="54" s:height="54">
+  <g s:type="div" transform="translate(220,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$div"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">/</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">/</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="mod" transform="translate(290,150)" s:width="54" s:height="54">
+  <g s:type="mod" transform="translate(290,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$mod"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">%</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">%</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="pow" transform="translate(360,150)" s:width="54" s:height="54">
+  <g s:type="pow" transform="translate(360,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$pow"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:14px;" class="$cell_id">**</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:14px;" class="$cell_id">**</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="eq" transform="translate(190,150)" s:width="54" s:height="54">
+  <g s:type="eq" transform="translate(190,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$eq"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">=</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">=</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="ne" transform="translate(260,150)" s:width="54" s:height="54">
+  <g s:type="ne" transform="translate(260,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$ne"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:14px;" class="$cell_id">!=</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:14px;" class="$cell_id">!=</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="ge" transform="translate(330,150)" s:width="54" s:height="54">
+  <g s:type="ge" transform="translate(330,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$ge"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:14px;" class="$cell_id">&gt;=</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:14px;" class="$cell_id">&gt;=</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="gt" transform="translate(400,150)" s:width="54" s:height="54">
+  <g s:type="gt" transform="translate(400,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$gt"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">&gt;</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">&gt;</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="lt" transform="translate(470,150)" s:width="54" s:height="54">
+  <g s:type="lt" transform="translate(470,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$lt"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">&lt;</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">&lt;</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="le" transform="translate(540,150)" s:width="54" s:height="54">
+  <g s:type="le" transform="translate(540,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$le"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:14px;" class="$cell_id">&lt;=</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:14px;" class="$cell_id">&lt;=</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="eqx" transform="translate(610,150)" s:width="54" s:height="54">
+  <g s:type="eqx" transform="translate(610,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$eqx"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:12px;" class="$cell_id">===</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:12px;" class="$cell_id">===</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
 
-  <g s:type="nex" transform="translate(680,150)" s:width="54" s:height="54">
+  <g s:type="nex" transform="translate(680,150)" s:width="64.8" s:height="64.8">
     <s:alias val="$nex"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:12px;" class="$cell_id">!==</text>
-    <g transform="translate(0,18)" s:x="0" s:y="18" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:12px;" class="$cell_id">!==</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(0,36)" s:x="0" s:y="36" s:pid="B">
+    <g transform="translate(0,43.2)" s:x="0" s:y="43.2" s:pid="B">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">B</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>
@@ -495,14 +495,14 @@ text {
     </g>
   </g>
 
-  <g s:type="neg" transform="translate(370,220)" s:width="54" s:height="54">
+  <g s:type="neg" transform="translate(370,220)" s:width="64.8" s:height="64.8">
     <s:alias val="$neg"/>
-    <circle cx="27" cy="27" r="27" class="$cell_id"/>
-    <text x="27" y="27" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">~</text>
-    <g transform="translate(0,27)" s:x="0" s:y="27" s:pid="A">
+    <circle cx="32.4" cy="32.4" r="32.4" class="$cell_id"/>
+    <text x="32.4" y="32.4" style="fill:#000; stroke:none; text-anchor:middle; dominant-baseline: middle; font-size:16px;" class="$cell_id">~</text>
+    <g transform="translate(0,21.6)" s:x="0" s:y="21.6" s:pid="A">
       <text x="2" y="2" style="fill:#000; stroke:none; text-anchor:start; dominant-baseline: middle;" class="$cell_id">A</text>
     </g>
-    <g transform="translate(54,27)" s:x="54" s:y="27" s:pid="Y">
+    <g transform="translate(64.8,32.4)" s:x="64.8" s:y="32.4" s:pid="Y">
       <text x="-2" y="2" style="fill:#000; stroke:none; text-anchor:end; dominant-baseline: middle;" class="$cell_id">Y</text>
     </g>
   </g>

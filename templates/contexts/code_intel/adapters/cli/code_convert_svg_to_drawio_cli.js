@@ -1033,7 +1033,12 @@ fs.readFile(inputFile, (err, data) => {
           }
 
           if (maxBw > 1) {
-            cell.$.value = `${cell._portInfo.name} [${maxBw - 1}:0]`;
+            const current = String(cell.$.value || cell._portInfo.name || "").trim();
+            if (/\[\s*\d+\s*:\s*\d+\s*\]\s*$/.test(current)) {
+              cell.$.value = current;
+            } else {
+              cell.$.value = `${current} [${maxBw - 1}:0]`;
+            }
           }
 
           // Clean up internal prop

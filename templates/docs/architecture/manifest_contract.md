@@ -1,17 +1,21 @@
 # FPGA Auto Manifest v0 (`fpga_auto.yml`)
 
 ## Goal
-`fpga_auto.yml` fixes project file discovery as declaration, not heuristics. This supports deterministic behavior across BAT and future SH/Linux ports.
+`fpga_auto.yml` fixes project file discovery as declaration, not heuristics. This supports deterministic behavior across BAT and SH/Linux ports.
 
 ## Manifest Location
 - Project root: `<project>/fpga_auto.yml`
 
 ## Project Root Policy
 - New projects are created under `<repo>/Project/<name>/`.
-- Canonical project-create entrypoint is `templates/contexts/project_bootstrap/adapters/bat/project_create.bat`.
+- Canonical project-create entrypoints:
+  - Windows: `templates/contexts/project_bootstrap/adapters/bat/project_create.bat`
+  - Linux: `templates/contexts/project_bootstrap/adapters/sh/project_create.sh`
 - Project creation auto-generates `<project>/fpga_auto.yml` from `templates/manifest/fpga_auto.template.yml`.
-- `MAIN.bat` discovers only `Project/*` projects with valid `fpga_auto.yml`.
-- Legacy root projects can be copied to `Project/*` with `templates/contexts/project_bootstrap/adapters/bat/project_migrate_legacy.bat`.
+- `MAIN.bat` and `MAIN.sh` discover only `Project/*` projects with valid `fpga_auto.yml`.
+- Legacy root projects can be copied to `Project/*` with:
+  - Windows: `templates/contexts/project_bootstrap/adapters/bat/project_migrate_legacy.bat`
+  - Linux: `templates/contexts/project_bootstrap/adapters/sh/project_migrate_legacy.sh`
 
 ## v0 Required Fields
 All fields below are required in v0:
@@ -79,8 +83,10 @@ If `<project>/fpga_auto.yml` does not exist:
 - command exits `2`
 - strict policy applies (no fallback in resolver/runtime flows)
 
-## BAT Integration Policy
-- Canonical BAT entrypoints initialize manifest context through `templates/shared/adapters/bat/bootstrap_manifest_context.bat`.
+## Adapter Integration Policy
+- Canonical adapter entrypoints initialize manifest context through:
+  - Windows: `templates/shared/adapters/bat/bootstrap_manifest_context.bat`
+  - Linux: `templates/shared/adapters/sh/bootstrap_manifest_context.sh`
 - Scripts run in manifest-only mode and use manifest-resolved file lists.
 - If manifest resolution fails (missing/parse/validation), scripts stop immediately (no fallback).
 

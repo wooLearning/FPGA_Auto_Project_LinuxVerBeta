@@ -105,22 +105,35 @@ To fully utilize the FPGA Automation Toolkit, ensure the following are installed
 
 1. **Run One-Time Toolkit Bootstrap (Recommended):**
    Run the one-time setup script from repository root:
+   - Windows:
    ```cmd
    setup_toolkit.bat --yes
+   ```
+   - Linux (Ubuntu/Debian):
+   ```bash
+   ./setup_toolkit.sh --yes
    ```
    This prepares Node.js/npm, Python 3.13, Icarus Verilog, Python packages (`jinja2`, `yowasp-yosys`), and runs `templates\\npm install`.  
    Vivado remains manual. If Vivado is already installed, you can register the path with:
    ```cmd
-   setup_toolkit.bat --yes --vivado-bin "C:\Xilinx\Vivado\2024.1\bin"
+   setup_toolkit.bat --yes --vivado-bin "C:\\Xilinx\\Vivado\\2024.1\\bin"
+   ```
+   ```bash
+   ./setup_toolkit.sh --yes --vivado-bin "/opt/Xilinx/Vivado/2024.1/bin"
    ```
 
 2. **Run the Toolkit:**
-   Simply double-click or run `MAIN.bat` from your command prompt. It will automatically detect valid projects inside the `Project/` directory (those containing an `fpga_auto.yml` manifest file) and provide an interactive terminal menu mapping out all available automation tasks.
+   - Windows: run `MAIN.bat`
+   - Linux: run `./MAIN.sh`
+   Both launchers automatically detect valid projects inside `Project/` (folders containing `fpga_auto.yml`) and provide the interactive automation menu.
 
 3. *(Optional)* **Legacy Project Migration**:
    To migrate root-level legacy projects into the structured `Project/*` format, you can run the bootstrap script:
    ```cmd
    templates\contexts\project_bootstrap\adapters\bat\project_migrate_legacy.bat
+   ```
+   ```bash
+   ./templates/contexts/project_bootstrap/adapters/sh/project_migrate_legacy.sh
    ```
 
 4. *(Optional)* **Manual Dependency Install**:
@@ -364,23 +377,36 @@ graph LR
 ### 🛠️ 시작하기 & 설치
 
 1. **초기 1회 환경 설정 실행 (권장):**
-   레포 루트에서 아래 BAT를 1회 실행하세요.
+   레포 루트에서 아래 스크립트를 1회 실행하세요.
+   - Windows:
    ```cmd
    setup_toolkit.bat --yes
+   ```
+   - Linux (Ubuntu/Debian):
+   ```bash
+   ./setup_toolkit.sh --yes
    ```
    이 스크립트는 Node.js/npm, Python 3.13, Icarus Verilog, Python 패키지(`jinja2`, `yowasp-yosys`), `templates\\npm install`까지 한 번에 준비합니다.  
    Vivado는 수동 설치이며, 설치 후 경로 반영은 다음처럼 실행할 수 있습니다.
    ```cmd
-   setup_toolkit.bat --yes --vivado-bin "C:\Xilinx\Vivado\2024.1\bin"
+   setup_toolkit.bat --yes --vivado-bin "C:\\Xilinx\\Vivado\\2024.1\\bin"
+   ```
+   ```bash
+   ./setup_toolkit.sh --yes --vivado-bin "/opt/Xilinx/Vivado/2024.1/bin"
    ```
 
 2. **툴킷 실행:**
-   단순히 `MAIN.bat` 파일을 더블 클릭하거나 명령 프롬프트에서 직접 실행하십시오. 스크립트가 `Project/` 내부의 유효한 프로젝트(`fpga_auto.yml` 보유 폴더)를 모두 자동 감지하고, 활용 가능한 인터랙티브 실행 메뉴를 띄워줍니다.
+   - Windows: `MAIN.bat`
+   - Linux: `./MAIN.sh`
+   두 실행기는 `Project/` 내부의 유효한 프로젝트(`fpga_auto.yml` 보유 폴더)를 자동 감지해 인터랙티브 메뉴를 제공합니다.
 
 3. *(선택)* **구버전 프로젝트 마이그레이션**:
    기존 루트 경로 등에 무질서하게 배치된 레거시 프로젝트를 표준 `Project/*` 구조로 복사/통합하려면 다음 스크립트를 사용하십시오.
    ```cmd
    templates\contexts\project_bootstrap\adapters\bat\project_migrate_legacy.bat
+   ```
+   ```bash
+   ./templates/contexts/project_bootstrap/adapters/sh/project_migrate_legacy.sh
    ```
 
 4. *(선택)* **수동 설치 모드**:
